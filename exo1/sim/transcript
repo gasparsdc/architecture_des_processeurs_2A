@@ -1,0 +1,66 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020 Linux 3.10.0-1160.108.1.el7.x86_64
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim RV32i_tb -do "debug_adp2.do" 
+# Start time: 14:04:54 on Jan 14,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.RV32i_tb(fast)
+# Loading work.RV32i_soc(fast)
+# Loading work.RV32i_top(fast)
+# Loading work.RV32i_pkg(fast)
+# Loading work.RV32i_datapath(fast)
+# Loading work.alu(fast)
+# Loading work.regfile(fast)
+# Loading work.RV32i_controlpath(fast)
+# Loading work.wsync_mem(fast)
+# Loading work.wsync_mem(fast__1)
+# debug_adp2.do
+# invalid command name "debug_adp2.do"
+add wave -position insertpoint  \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dp/regfile_inst/register_r
+add wave -position insertpoint  \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/clk_i \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_add_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_ble_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_di_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_do_i \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_re_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/dmem_we_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/imem_add_o \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/imem_data_i
+add wave -position insertpoint  \
+sim:/RV32i_tb/RV32i_soc_inst/RV32i_core/resetn_i
+run -all
+# half running period= 5.000000
+# Simulation stops at               170000
+# ** Note: $stop    : ../tb/RV32i_tb.sv(70)
+#    Time: 170 ns  Iteration: 1  Instance: /RV32i_tb
+# Break in Module RV32i_tb at ../tb/RV32i_tb.sv line 70
+restart
+# Closing VCD file "dump.vcd"
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.RV32i_tb(fast)
+# Loading work.RV32i_soc(fast)
+# Loading work.RV32i_top(fast)
+# Loading work.RV32i_pkg(fast)
+# Loading work.RV32i_datapath(fast)
+# Loading work.alu(fast)
+# Loading work.regfile(fast)
+# Loading work.RV32i_controlpath(fast)
+# Loading work.wsync_mem(fast)
+# Loading work.wsync_mem(fast__1)
+run
+# half running period= 5.000000
+# End time: 14:10:55 on Jan 14,2025, Elapsed time: 0:06:01
+# Errors: 0, Warnings: 0
